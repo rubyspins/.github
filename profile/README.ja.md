@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rubyspins.org/ja/"><img src="https://rubyspins.org/assets/ruby-spins-logo-top-transparent.png" alt="Ruby Spins" width="120"></a>
+  <a href="https://rubyspins.org/ja/"><img src="https://github.com/rubyspins/.github/raw/main/profile/logo.png" alt="Ruby Spins" width="180"></a>
 </p>
 
 <h1 align="center">さあ、Ruby をスピンアップ！</h1>
