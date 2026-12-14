@@ -4,13 +4,6 @@ labels: [enhancement]
 body:
   - type: textarea
     attributes:
-      label: What do you want to build?
+      label: What you want to build, and the Ruby you wish worked
     validations:
       required: true
-  - type: textarea
-    attributes:
-      label: Smallest Ruby example you wish worked
-      render: ruby
-  - type: textarea
-    attributes:
-      label: What you tried
