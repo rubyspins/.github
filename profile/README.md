@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://rubyspins.org">rubyspins.org</a> ·
-  <a href="https://rubyspins.org/ja/">日本語</a> ·
+  <a href="https://github.com/rubyspins/.github/blob/main/profile/README.ja.md">日本語</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#build-with-us">Build with us</a>
 </p>
