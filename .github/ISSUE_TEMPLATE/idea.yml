@@ -1,0 +1,9 @@
+name: Idea
+description: A feature, or a library you wish worked with Spinel
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What you want to build, and the Ruby you wish worked
+    validations:
+      required: true

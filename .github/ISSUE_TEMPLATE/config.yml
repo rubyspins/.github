@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/rubyspins/.github/blob/main/SECURITY.md
+    about: Report privately through the repo's Security tab, not in an issue.

@@ -1,0 +1,13 @@
+name: Bug
+description: Something works differently than expected
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Smallest failing Ruby code, expected and actual output
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions and OS
+      placeholder: road 0.5.2, ruby 3.4.1, spinel 2cee0d0, macOS arm64
