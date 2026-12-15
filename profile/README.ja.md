@@ -19,7 +19,7 @@ CRuby で動き、[Spinel](https://github.com/matz/spinel) でコンパイルで
 
 | | | |
 | --- | --- | --- |
-| **[Road](https://github.com/rubyspins/road)** | 小型 Web フレームワーク：ルーティング、型付きパラメータ、セッション、事前コンパイル ERB | `gem "road"` |
+| **[Spin Road](https://github.com/rubyspins/spin-road)** | 小型 Web フレームワーク：ルーティング、型付きパラメータ、セッション、事前コンパイル ERB | `gem "spin-road"` |
 | **[Spinoff](https://github.com/rubyspins/spinoff)** | Sequel 風の SQLite データセットとマイグレーション | `gem "spin-off"` |
 | **[spinel-check](https://github.com/rubyspins/spinel-check)** | Spinel でビルド・テストする GitHub Action | Action |
 

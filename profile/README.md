@@ -19,7 +19,7 @@ Small, independent libraries that run on CRuby and compile with [Spinel](https:/
 
 | | | |
 | --- | --- | --- |
-| **[Road](https://github.com/rubyspins/road)** | Minimal web framework: routes, typed params, sessions, precompiled ERB | `gem "road"` |
+| **[Spin Road](https://github.com/rubyspins/spin-road)** | Minimal web framework: routes, typed params, sessions, precompiled ERB | `gem "spin-road"` |
 | **[Spinoff](https://github.com/rubyspins/spinoff)** | Sequel-inspired SQLite datasets and migrations | `gem "spin-off"` |
 | **[spinel-check](https://github.com/rubyspins/spinel-check)** | GitHub Action to build and test with Spinel | Action |
 
