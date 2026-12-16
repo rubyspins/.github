@@ -15,13 +15,25 @@ CRuby で動き、[Spinel](https://github.com/matz/spinel) でコンパイルで
 
 💎 **Ruby ファースト** · ⚡ **標準で高速** · 🪶 **小さく設計**
 
-## ライブラリ
+## 組み合わせて使う部品
 
-| | | |
-| --- | --- | --- |
-| **[Spin Road](https://github.com/rubyspins/spin-road)** | 小型 Web フレームワーク：ルーティング、型付きパラメータ、セッション、事前コンパイル ERB | `gem "spin-road"` |
-| **[Spinoff](https://github.com/rubyspins/spinoff)** | Sequel 風の SQLite データセットとマイグレーション | `gem "spin-off"` |
-| **[spinel-check](https://github.com/rubyspins/spinel-check)** | Spinel でビルド・テストする GitHub Action | Action |
+ぴったり組み合わさる小さな gem。1 つだけでも、必要なものを組み合わせても使えます。
+
+| Gem | できること |
+| --- | --- |
+| **Web** | |
+| [`spin-road`](https://github.com/rubyspins/spin-road) | Web フレームワーク：ルーティング、型付きパラメータ、セッション、事前コンパイル ERB |
+| [`spin-solid`](https://github.com/rubyspins/spin-solid) | Solid 2 + Civet のフロントエンド。Road アプリにも単体でも |
+| [`spin-bridge`](https://github.com/rubyspins/spin-bridge) | Ruby のロジックを型付き WebAssembly としてブラウザで実行 |
+| **データ** | |
+| [`spin-off`](https://github.com/rubyspins/spinoff) | SQLite 向けの Sequel 風データセット、モデル、マイグレーション。PostgreSQL は任意 |
+| [`spin-cache`](https://github.com/rubyspins/spin-cache) | 専用の SQLite ファイルに保存するキャッシュ |
+| [`spin-storage`](https://github.com/rubyspins/spin-storage) | ローカルディスクまたは S3 へのファイル保存 |
+| **運用と計測** | |
+| [`spin-jobs`](https://github.com/rubyspins/spin-jobs) | データと一緒にコミットされるバックグラウンドジョブ |
+| [`spin-profiler`](https://github.com/rubyspins/spin-profiler) | リクエストごとのクエリと時間、テスト用の N+1 チェック |
+
+自分の gem は [spin-gem-template](https://github.com/rubyspins/spin-gem-template) から作り、GitHub Action の [spinel-check](https://github.com/rubyspins/spinel-check) で Spinel でもテストできます。
 
 ```ruby
 class App < Road
