@@ -15,13 +15,25 @@ Small, independent libraries that run on CRuby and compile with [Spinel](https:/
 
 💎 **Ruby first** · ⚡ **Fast by default** · 🪶 **Small by design**
 
-## Projects
+## Building blocks
 
-| | | |
-| --- | --- | --- |
-| **[Spin Road](https://github.com/rubyspins/spin-road)** | Minimal web framework: routes, typed params, sessions, precompiled ERB | `gem "spin-road"` |
-| **[Spinoff](https://github.com/rubyspins/spinoff)** | Sequel-inspired SQLite datasets and migrations | `gem "spin-off"` |
-| **[spinel-check](https://github.com/rubyspins/spinel-check)** | GitHub Action to build and test with Spinel | Action |
+Small gems that fit together. Use one, or combine the ones you need. [See them all with ready-made sets](https://rubyspins.org/gems/).
+
+| Gem | What it does |
+| --- | --- |
+| **Web** | |
+| [`spin-road`](https://github.com/rubyspins/spin-road) | Web framework: routes, typed params, sessions, precompiled ERB |
+| [`spin-solid`](https://github.com/rubyspins/spin-solid) | Solid 2 + Civet frontend, for a Road app or on its own |
+| [`spin-bridge`](https://github.com/rubyspins/spin-bridge) | Your Ruby logic in the browser, as typed WebAssembly |
+| **Data** | |
+| [`spin-off`](https://github.com/rubyspins/spinoff) | Sequel-like datasets, models and migrations for SQLite, with optional PostgreSQL |
+| [`spin-cache`](https://github.com/rubyspins/spin-cache) | A cache in its own SQLite file |
+| [`spin-storage`](https://github.com/rubyspins/spin-storage) | File storage on local disk or S3 |
+| **Run and measure** | |
+| [`spin-jobs`](https://github.com/rubyspins/spin-jobs) | Background jobs that commit with your data |
+| [`spin-profiler`](https://github.com/rubyspins/spin-profiler) | Queries and timings per request, and N+1 checks for tests |
+
+Make your own with [spin-gem-template](https://github.com/rubyspins/spin-gem-template), and test it on Spinel with the [spinel-check](https://github.com/rubyspins/spinel-check) GitHub Action.
 
 ```ruby
 class App < Road
