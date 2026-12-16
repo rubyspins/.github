@@ -17,7 +17,7 @@ Small, independent libraries that run on CRuby and compile with [Spinel](https:/
 
 ## Building blocks
 
-Small gems that fit together. Use one, or combine the ones you need.
+Small gems that fit together. Use one, or combine the ones you need. The [Spins page](https://rubyspins.org/gems/) has their API docs.
 
 | Gem | What it does |
 | --- | --- |
