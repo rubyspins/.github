@@ -26,7 +26,7 @@ CRuby で動き、[Spinel](https://github.com/matz/spinel) でコンパイルで
 | [`spin-solid`](https://github.com/rubyspins/spin-solid) | Solid 2 + Civet のフロントエンド。Road アプリにも単体でも |
 | [`spin-bridge`](https://github.com/rubyspins/spin-bridge) | Ruby のロジックを型付き WebAssembly としてブラウザで実行 |
 | **データ** | |
-| [`spin-off`](https://github.com/rubyspins/spinoff) | SQLite 向けの Sequel 風データセット、モデル、マイグレーション。PostgreSQL は任意 |
+| [`spin-off`](https://github.com/rubyspins/spinoff) | Sequel 風のデータセット、モデル、マイグレーション |
 | [`spin-cache`](https://github.com/rubyspins/spin-cache) | 専用の SQLite ファイルに保存するキャッシュ |
 | [`spin-storage`](https://github.com/rubyspins/spin-storage) | ローカルディスクまたは S3 へのファイル保存 |
 | **運用と計測** | |

@@ -26,7 +26,7 @@ Small gems that fit together. Use one, or combine the ones you need.
 | [`spin-solid`](https://github.com/rubyspins/spin-solid) | Solid 2 + Civet frontend, for a Road app or on its own |
 | [`spin-bridge`](https://github.com/rubyspins/spin-bridge) | Your Ruby logic in the browser, as typed WebAssembly |
 | **Data** | |
-| [`spin-off`](https://github.com/rubyspins/spinoff) | Sequel-like datasets, models and migrations for SQLite, with optional PostgreSQL |
+| [`spin-off`](https://github.com/rubyspins/spinoff) | Sequel-like datasets, models and migrations |
 | [`spin-cache`](https://github.com/rubyspins/spin-cache) | A cache in its own SQLite file |
 | [`spin-storage`](https://github.com/rubyspins/spin-storage) | File storage on local disk or S3 |
 | **Run and measure** | |
