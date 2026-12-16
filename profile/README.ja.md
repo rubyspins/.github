@@ -17,7 +17,7 @@ CRuby で動き、[Spinel](https://github.com/matz/spinel) でコンパイルで
 
 ## 組み合わせて使う部品
 
-ぴったり組み合わさる小さな gem。1 つだけでも、必要なものを組み合わせても使えます。
+ぴったり組み合わさる小さな gem。1 つだけでも、必要なものを組み合わせても使えます。API ドキュメントは [Spins ページ](https://rubyspins.org/ja/gems/)（API は英語）にあります。
 
 | Gem | できること |
 | --- | --- |
