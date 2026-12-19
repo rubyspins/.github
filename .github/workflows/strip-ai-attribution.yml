@@ -1,0 +1,34 @@
+# Removes AI tools' attribution lines ("Generated with Claude Code", Co-Authored-By: Claude,
+# claude.ai session links) from a pull request's description. Each rubyspins repo calls it from
+# .github/workflows/strip-ai-attribution.yml on pull_request_target. It reads only this repo's
+# script, never the pull request's code, so it's safe for pull requests from forks.
+name: Strip AI attribution
+on:
+  workflow_call:
+permissions: {}
+jobs:
+  strip:
+    runs-on: ubuntu-24.04
+    permissions:
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: rubyspins/.github
+          ref: main
+          sparse-checkout: scripts/strip-ai-attribution.cjs
+          sparse-checkout-cone-mode: false
+          path: org
+          persist-credentials: false
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { strip } = require(`${process.env.GITHUB_WORKSPACE}/org/scripts/strip-ai-attribution.cjs`)
+            const pr = context.payload.pull_request
+            if (!pr) return
+            const { data } = await github.rest.pulls.get({ ...context.repo, pull_number: pr.number })
+            const body = data.body ?? ""
+            const cleaned = strip(body)
+            if (cleaned === body) return core.info("No attribution lines.")
+            await github.rest.pulls.update({ ...context.repo, pull_number: pr.number, body: cleaned })
+            core.info("Removed attribution lines from the description.")
