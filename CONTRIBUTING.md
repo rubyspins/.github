@@ -18,3 +18,4 @@ Show the smallest Ruby code that fails, and include:
 - Add a line under `## [Unreleased]` in `CHANGELOG.md` where there is one.
 
 By contributing you agree your work is released under the repo's MIT license.
+
