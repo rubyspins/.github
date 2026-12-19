@@ -1,7 +1,7 @@
 # Removes AI tools' attribution lines ("Generated with Claude Code", Co-Authored-By: Claude,
 # claude.ai session links) from a pull request's description. Each rubyspins repo calls it from
-# .github/workflows/strip-ai-attribution.yml on pull_request_target. It reads only this repo's
-# script, never the pull request's code, so it's safe for pull requests from forks.
+# .github/workflows/strip-ai-attribution.yml on pull_request, for pull requests from its own
+# branches. It reads only this repo's script, never the pull request's code.
 name: Strip AI attribution
 on:
   workflow_call:
