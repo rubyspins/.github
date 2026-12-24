@@ -17,21 +17,15 @@ CRuby で動き、[Spinel](https://github.com/matz/spinel) でコンパイルで
 
 ## 組み合わせて使う部品
 
-ぴったり組み合わさる小さな gem。1 つだけでも、必要なものを組み合わせても使えます。API ドキュメントは [Spins ページ](https://rubyspins.org/ja/gems/)（API は英語）にあります。
+組み合わせて使える小さな gem です。まずはこの三つから。
 
 | Gem | できること |
 | --- | --- |
-| **Web** | |
-| [`spin-road`](https://github.com/rubyspins/spin-road) | Web フレームワーク：ルーティング、型付きパラメータ、セッション、事前コンパイル ERB |
-| [`spin-solid`](https://github.com/rubyspins/spin-solid) | Solid 2 + Civet のフロントエンド。Road アプリにも単体でも |
-| [`spin-bridge`](https://github.com/rubyspins/spin-bridge) | Ruby のロジックを型付き WebAssembly としてブラウザで実行 |
-| **データ** | |
-| [`spin-off`](https://github.com/rubyspins/spinoff) | Sequel 風のデータセット、モデル、マイグレーション |
-| [`spin-cache`](https://github.com/rubyspins/spin-cache) | 専用の SQLite ファイルに保存するキャッシュ |
-| [`spin-storage`](https://github.com/rubyspins/spin-storage) | ローカルディスクまたは S3 へのファイル保存 |
-| **運用と計測** | |
-| [`spin-jobs`](https://github.com/rubyspins/spin-jobs) | データと一緒にコミットされるバックグラウンドジョブ |
-| [`spin-profiler`](https://github.com/rubyspins/spin-profiler) | リクエストごとのクエリと時間、テスト用の N+1 チェック |
+| [**Spin Road**](https://rubyspins.org/ja/spin-road/) | Rack でも、単一のネイティブバイナリでも動く Web フレームワーク |
+| [**Spinoff**](https://rubyspins.org/ja/spinoff/) | Sequel 風のデータセット、モデル、マイグレーション。SQLite と PostgreSQL に対応 |
+| [**Spin Jobs**](https://github.com/rubyspins/spin-jobs) | データと同じトランザクションでコミットされるバックグラウンドジョブ |
+
+**[すべての gem を見る →](https://rubyspins.org/ja/gems/)** 実際のアプリでの使い方は、37signals のチャットアプリを移植した [Campfire](https://github.com/rubyspins/spin-campfire) で見られます。
 
 自分の gem は [spin-gem-template](https://github.com/rubyspins/spin-gem-template) から作り、GitHub Action の [spinel-check](https://github.com/rubyspins/spinel-check) で Spinel でもテストできます。
 
