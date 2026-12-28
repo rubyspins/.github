@@ -14,6 +14,7 @@ Show the smallest Ruby code that fails, and include:
 
 - One change per PR. Open an issue first for anything large.
 - Follow the repo's `DEVELOPING.md` for setup and checks, if it has one.
+- Run `bin/lint` where there is one; `bin/lint -a` fixes most style. The rules are in [spin-lint](https://github.com/rubyspins/spin-lint).
 - Add a test. For gems, behaviour must match on CRuby and in the native build.
 - Add a line under `## [Unreleased]` in `CHANGELOG.md` where there is one.
 
